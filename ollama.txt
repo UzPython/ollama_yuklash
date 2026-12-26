@@ -6,7 +6,7 @@ Ollama orqali cheklovsiz AI (Dolphin-Phi) o'rnatish qo'llanmasi
 2. "Download" tugmasini bosing va operatsion tizimingizga mos versiyani yuklab olib, kompyuterga o'rnating.
 
 3. O'rnatish tugagach, Terminal (PowerShell yoki CMD) oynasini oching va quyidagi buyruqni kiriting:
-   ollama run dolphin-phi
+   ollama run qwen2.5:3b
 
 4. Model yuklanishini kuting (taxminan 1.6 GB). Yuklanib bo'lgach, chat avtomatik ochiladi va bemalol foydalanishingiz mumkin.
 
