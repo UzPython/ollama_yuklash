@@ -12,6 +12,6 @@ Ollama orqali cheklovsiz AI (Dolphin-Phi) o'rnatish qo'llanmasi
 
 Foydali buyruqlar:
 - Chatdan chiqish: /bye
-- Keyingi safar qayta ishga tushirish: ollama run dolphin-phi
+- Keyingi safar qayta ishga tushirish: ollama run qwen2.5:3b
 
 Eslatma: Iltimos, ushbu qo'llanma va sun'iy intellektdan faqat yaxshi va foydali maqsadlarda foydalaning!
