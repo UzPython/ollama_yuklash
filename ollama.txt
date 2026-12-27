@@ -8,10 +8,10 @@ Ollama orqali cheklovsiz AI (qwen3) o'rnatish qo'llanmasi
 3. O'rnatish tugagach, Terminal (PowerShell yoki CMD) oynasini oching va quyidagi buyruqni kiriting:
    ollama run huihui_ai/qwen3-abliterated:4b
 
-4. Model yuklanishini kuting (taxminan 1.6 GB). Yuklanib bo'lgach, chat avtomatik ochiladi va bemalol foydalanishingiz mumkin.
+4. Model yuklanishini kuting (taxminan 4.9 GB). Yuklanib bo'lgach, chat avtomatik ochiladi va bemalol foydalanishingiz mumkin.
 
 Foydali buyruqlar:
 - Chatdan chiqish: /bye
-- Keyingi safar qayta ishga tushirish: ollama run qwen2.5:3b
+- Keyingi safar qayta ishga tushirish: cmd yoki terminalga shuni yozing ollama run huihui_ai/qwen3-abliterated:4b
 
 Eslatma: Iltimos, ushbu qo'llanma va sun'iy intellektdan faqat yaxshi va foydali maqsadlarda foydalaning!
